@@ -1,0 +1,297 @@
+/* Reset */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  background:#f5f7fa;
+  color:#222;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 60px;
+  background:rgba(0,0,0,0.7);
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+
+.logo{
+  color:white;
+  font-weight:bold;
+  font-size:20px;
+}
+
+.links a{
+  color:white;
+  text-decoration:none;
+  margin-left:25px;
+  transition:0.3s;
+  font-weight:500;
+}
+
+.links a:hover{
+  color:#00c3ff;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+  height:100vh;
+  background:url("download.jpg") center/cover no-repeat;
+  position:relative;
+  color:white;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+/* Overlay */
+.hero::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.5);
+  z-index:0;
+}
+
+.hero h1,
+.hero p,
+.hero button{
+  position:relative;
+  z-index:1;
+}
+
+.hero h1{
+  font-size:50px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  margin-bottom:30px;
+  opacity:0.9;
+}
+
+/* Hero Button */
+
+#newBtn{
+  position:fixed;
+  left:50%;
+  transform:translate(-50%, 0);
+  bottom:100px;
+
+  padding:15px 35px;
+  font-size:18px;
+  border:none;
+  border-radius:30px;
+  background:#00c3ff;
+  color:white;
+  cursor:pointer;
+  transition:0.6s ease;
+  box-shadow:0 10px 20px rgba(0,0,0,0.3);
+  z-index:1001;
+}
+
+#newBtn:hover{
+  transform:translateY(-5px);
+  background:#0099cc;
+}
+
+#newBtn.move{
+  transform:translate(490px, 85px);
+}
+/* ================= SECTIONS ================= */
+
+.section{
+  min-height:75vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:40px;
+  padding-top:100px;
+}
+
+/* ================= APARTMENT ================= */
+
+.apartments{
+  flex-direction:column;
+  background:#f9f9f9;
+  text-align:center;
+}
+
+.apartments h2{
+  margin-bottom:40px;
+  font-size:35px;
+}
+
+/* Card */
+
+.card{
+  width:350px;
+  background:white;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 15px 30px rgba(0,0,0,0.1);
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:20px;
+}
+
+.card-content h3{
+  margin-bottom:15px;
+  font-size:20px;
+}
+
+.card-content p{
+  font-size:14px;
+  color:#555;
+  margin-bottom:20px;
+  line-height:1.6;
+}
+
+.card-btn{
+  padding:10px 20px;
+  border:none;
+  background:#00c3ff;
+  color:white;
+  border-radius:20px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.card-btn:hover{
+  background:#0099cc;
+}
+/* ================= CONTACT SECTION ================= */
+
+.contact{
+  flex-direction:column;
+  text-align:center;
+  background:#111;
+  color:white;
+}
+
+.contact h2{
+  font-size:35px;
+  margin-bottom:20px;
+}
+
+.contact p{
+  margin-bottom:30px;
+  opacity:0.8;
+}
+
+/* Facebook Button inside contact */
+
+.facebook-contact{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:15px 30px;
+  background:#1877f2;
+  color:white;
+  text-decoration:none;
+  border-radius:30px;
+  font-size:18px;
+  transition:0.3s;
+  box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.facebook-contact:hover{
+  background:#0d65d9;
+  transform:translateY(-5px);
+}
+/* ================= CONTACT SECTION ================= */
+
+.instagramcontact{
+  flex-direction:column;
+  text-align:center;
+  background:#111;
+  color:white;
+}
+
+.instagramcontact h2{
+  font-size:35px;
+  margin-bottom:20px;
+}
+
+.instagramcontact p{
+  margin-bottom:30px;
+  opacity:0.8;
+}
+
+/* Facebook Button inside contact */
+
+.instagram-contact{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:15px 30px;
+  background:#b803f4;
+  color:white;
+  text-decoration:none;
+  border-radius:30px;
+  font-size:18px;
+  transition:0.3s;
+  box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.instagram-contact:hover{
+  background:#b803f4;
+  transform:translateY(-5px);
+}
+/* ================= WHAT IS NEW ================= */
+
+.new-section{
+  background:white;
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+  padding:120px 10%;
+}
+
+.new-content{
+  max-width:700px;
+  text-align:left;
+}
+
+.new-content h2{
+  font-size:42px;
+  margin-bottom:25px;
+  color:#00c3ff;
+}
+
+.new-content p{
+  font-size:20px;
+  line-height:1.8;
+  color:#444;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Thing In Egypt</title>
+<link rel="stylesheet" href="styels.css">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">Madenty Guide</div>
+  <div class="links">
+    <a href="#home">Home</a>
+    <a href="#new">Welcome</a>
+    <a href="#touristattractions">See all tourist attractions </a>
+
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <h1>Discover Egypt's tourist attractions</h1>
+  <h1>اكتشف معالم مصر السياحيه</h1>
+  <p>دليلك السياحي الكامل</p>
+  <button id="newBtn" onclick="scrollToSection('new')">Welcom↓</button>
+</section>
+
+<section id="new" class="section new-section">
+  <div class="new-content">
+    <h2>Welcome</h2>
+    <p>
+      Egypt is full of charm, and its tourist attractions are 
+      everywhere. Egypt is the mother of the world; we've done things 
+      there you wouldn't expect. Egypt, the mother of the world, will 
+      always remain so. Welcome to Egypt, our country, and its tourist 
+      attractions, with its location on the map.
+    </p>
+  </div>
+</section>
+
+<section id="touristattractions" class="section apartments">
+  <h2>Best tourist attractions</h2>
+  <div class="card">
+    <img src="unnamed.webp" alt="Wadi El Gemal in Marsa Alam">
+    <div class="card-content">
+      <h3>Wadi El Gemal in Marsa Alam</h3>
+      <p>
+ Wadi El Gemal Reserve in Marsa Alam, the Enchanted 
+ Lake in Ras Mohammed, El Gara Cave in the Western Desert, 
+ the Mountain of the Dead in Siwa.
+      </p>
+     <button class="card-btn" onclick="goToPlaces()">See More</button>
+    </div>
+  </div>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>

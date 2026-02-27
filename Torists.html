@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Tourist Attractions</title>
+<link rel="stylesheet" href="toristes.css">
+</head>
+<body>
+
+<a href="index.html" class="back-btn">← Back to Home</a>
+
+<h1 class="title">Tourist Attractions In Egypt</h1>
+
+<div class="places-container">
+
+  <!-- 1. Wadi El Gemal -->
+  <div class="place-card"
+       data-title="Wadi El Gemal"
+       data-description="Wadi El Gemal Reserve in Marsa Alam, the Enchanted Lake in Ras Mohammed, El Gara Cave in the Western Desert, the Mountain of the Dead in Siwa, and the Black Desert, in addition to hidden treasures in Cairo such as the Sultan Hassan Complex and Babylon Fortress."
+       data-image="unnamed.webp"
+       data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3447.123456789!2d35.0987374!3d24.4746631!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15b56a61bdf20451:0x46542e41964f13b6!2sWadi%20el%20Gemal%20Reserve!5e0!3m2!1sen!2seg!4v1690000000000"
+       data-location="https://www.google.com/maps/place/Wadi+el+Gemal+Reserve/@24.4745046,35.0990277,18z/"
+       onclick="openPlace(this)">
+    <img src="unnamed.webp" alt="Wadi El Gemal">
+    <h3>Wadi El Gemal</h3>
+    <p>Wadi El Gemal Reserve in Marsa Alam, the Enchanted Lake in Ras Mohammed, El Gara Cave in the Western Desert, the Mountain of the Dead in Siwa, and the Black Desert, in addition to hidden treasures in Cairo such as the Sultan Hassan Complex and Babylon Fortress.</p>
+  </div>
+
+  <!-- 2. Giza Pyramids -->
+  <div class="place-card"
+       data-title="Giza Pyramids"
+       data-description="It is one of the most famous archaeological sites in Egypt, encompassing the pyramids of the Fourth Dynasty kings Khufu, his son Khafre, and his grandson Menkaure, as well as the famous Sphinx."
+       data-image="الاهرامات-6.webp"
+       data-map="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d13824.444268730485!2d31.1343956!3d29.9762379!3m2!1i1024!2i768!4f13.1!2m1!1z2KfZhNin2YfYsdin2YXYp9iq4oCt!5e0!3m2!1sen!2seg!4v1772199067246!5m2!1sen!2seg"
+       data-location="https://www.google.com/maps/place/Giza+Pyramids/"
+       onclick="openPlace(this)">
+    <img src="الاهرامات-6.webp" alt="Giza Pyramids">
+    <h3>Giza Pyramids</h3>
+    <p>It is one of the most famous archaeological sites in Egypt, encompassing the pyramids of the Fourth Dynasty kings Khufu, his son Khafre, and his grandson Menkaure, as well as the famous Sphinx.</p>
+  </div>
+
+  <!-- 3. Elba Mountain Reserve -->
+  <div class="place-card"
+       data-title="Elba Mountain Reserve in Halayeb"
+       data-description="Marsa Alam (Red Sea) is a direct, roughly 220–230 km desert route that connects Upper Egypt with the Red Sea coast."
+       data-image="unnamed.jpg"
+       data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d316084.84269618416!2d36.19077204422214!3d22.175945338292766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145c2f4e0c4d82e9%3A0xd73d5f450cf55c2e!2sMarsa%20Alam%20Rd%2C%20Egypt!5e0!3m2!1sar!2seg!4v1700000000000"
+       data-location="https://www.google.com/maps/place/Elba+Mountain+Reserve+in+Halayeb/"
+       onclick="openPlace(this)">
+    <img src="unnamed.jpg" alt="Elba Mountain Reserve in Halayeb">
+    <h3>Elba Mountain Reserve in Halayeb</h3>
+    <p>Marsa Alam (Red Sea) is a direct, roughly 220–230 km desert route that connects Upper Egypt with the Red Sea coast.</p>
+  </div>
+
+  <!-- 4. Grand Egyptian Museum -->
+  <div class="place-card"
+       data-title="Grand Egyptian Museum"
+       data-description="The Grand Egyptian Museum is the world’s largest museum dedicated to a single civilization, located next to the Giza Pyramids." 
+       data-image="download (1).jpg"
+       data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3455.520807758524!2d31.121865975551653!3d29.993198574949318!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14584534984a8ad1%3A0x45764c5bc4ec261a!2sThe%20Grand%20Egyptian%20Museum!5e0!3m2!1sen!2seg!4v1772201107808!5m2!1sen!2seg"
+       data-location="https://www.google.com/maps/place/Grand+Egyptian+Museum"
+       onclick="openPlace(this)">
+    <img src="download (1).jpg" alt="Grand Egyptian Museum">
+    <h3>Grand Egyptian Museum</h3>
+    <p>The Grand Egyptian Museum is the world’s largest museum dedicated to a single civilization, located next to the Giza Pyramids.</p>
+  </div>
+
+  <!-- 5. Siwa Oasis -->
+  <div class="place-card"
+       data-title="Siwa Oasis"
+       data-description="Siwa Oasis is a beautiful desert oasis with ancient ruins, palm trees, and salt lakes in the Western Desert." 
+       data-image="download (2).jpg"
+       data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55721.647680432594!2d25.526837849999996!3d29.2058135!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x147aaface8f3a523%3A0x6f335df8f19a074d!2sSiwa%20Oasis%2C%20Siwa%2C%20Marsa%20Matrouh%20Governorate!5e0!3m2!1sen!2seg!4v1772201269397!5m2!1sen!2seg"
+       data-location="https://www.google.com/maps/place/Siwa+Oasis"
+       onclick="openPlace(this)">
+    <img src="download (2).jpg" alt="Siwa Oasis">
+    <h3>Siwa Oasis</h3>
+    <p>Siwa Oasis is a beautiful desert oasis with ancient ruins, palm trees, and salt lakes in the Western Desert.</p>
+  </div>
+
+  <!-- 6. White Desert -->
+  <div class="place-card"
+       data-title="White Desert"
+       data-description="The surreal White Desert National Park is known for its chalk-white rock formations in the Western Desert." 
+       data-image="download (3).jpg"
+       data-map="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d110573.76797265725!2d31.257852642448185!3d29.99579994116543!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1swhite%20desert!5e0!3m2!1sen!2seg!4v1772201442151!5m2!1sen!2seg"
+       data-location="https://www.google.com/maps/place/White+Desert+National+Park"
+       onclick="openPlace(this)">
+    <img src="download (3).jpg" alt="White Desert">
+    <h3>White Desert</h3>
+    <p>The surreal White Desert National Park is known for its chalk-white rock formations in the Western Desert.</p>
+  </div>
+
+</div>
+
+<!-- Popup واحد فقط -->
+<div class="popup" id="popup">
+  <span class="close" onclick="closePlace()">×</span>
+  <div class="popup-content">
+    <img id="popupImg" alt="Place Image">
+    <div class="popup-info">
+      <h2 id="popupTitle"></h2>
+      <p id="popupDesc"></p>
+      <iframe id="popupMap" width="100%" height="250" style="border-radius:15px; margin-top:15px;" loading="lazy"></iframe>
+      <a id="popupLocation" class="location-btn" target="_blank">View Location</a>
+    </div>
+  </div>
+</div>
+
+<script src="toristes.js"></script>
+</body>
+</html>
